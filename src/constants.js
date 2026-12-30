@@ -295,9 +295,9 @@ export const liveApps = [...pytechApps, ...moreApps];
 
 export const education = {
   degree: "B.Tech in Computer Science",
-  school: "TITE College, Bhopal (RGPV University)",
+  school: "Technocrats Institute of Technology (Excellence), Bhopal",
   date: "2022 - 2026",
-  grade: "7.19 CGPA",
+  grade: "First Division",
 };
 
 // The large panels at the top of the Apps section. `name` must match an app in liveApps.

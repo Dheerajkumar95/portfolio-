@@ -100,8 +100,9 @@ const Experience = () => {
             <div className="tilt glass round-card flex flex-col items-center justify-between gap-x-10 gap-y-3 p-7 text-center sm:flex-row sm:text-left sm:px-9">
               <div>
                 <h3 className="text-2xl font-bold">{education.degree}</h3>
-                <p className="mt-1 text-mist">
-                  {education.school}, {education.grade}
+               <p className="mt-1 text-mist">{education.school}</p>
+                 <p className="mt-3 inline-block rounded-full bg-marigold px-3 py-1 text-sm font-semibold text-ink">
+                 {education.grade}
                 </p>
               </div>
               <DatePill>{education.date}</DatePill>
