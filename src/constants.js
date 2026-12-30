@@ -1,7 +1,7 @@
 import { moreApps } from "./add-here";
 
 // ---- Links used in more than one place ----
-export const CV_URL = "https://drive.google.com/file/d/1i0oz2ESry5knevMzYW9q1n5ppz8AJMGV/view?usp=drive_link";
+export const CV_URL = "https://drive.google.com/file/d/19GNPNZUhojmpk1rUEhmJppP8sZUElbZx/view?usp=sharing";
 // Size of your photo at the top of the page, in pixels. Bigger number = bigger photo.
 export const PHOTO_SIZE = 280;
 
